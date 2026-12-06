@@ -44,6 +44,34 @@ SOURCE_INTERVAL = 2  # 每个源之间的间隔秒数（降低被限流概率）
 
 # 判定"像 TVBox 单仓配置"的顶层字段
 TVBOX_KEYS = ("sites", "spiders", "lives", "store", "exts", "parses", "flags")
+
+# ---- EPG 修正：把上游源里已失效/被 DNS 污染的 EPG 地址统一替换为可用接口 ----
+# {name} 会替换为频道名，{date} 替换为当天日期（diyp 查询式接口）
+EPG_REPLACEMENT = "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+# 已知失效/被污染的 EPG 服务器（域名匹配即替换）
+EPG_DEAD_HOSTS = (
+    "material.1989.click",
+    "epg.112114.xyz",
+    "diyp.112114.xyz",
+    "cdn.1678520.xyz",
+)
+
+def fix_lives_epg(data):
+    """原地修正配置中 lives 的 epg 字段：
+    - 命中失效域名或为空的条目替换为 EPG_REPLACEMENT
+    - 支持 lives 为 list[dict] 或 {group: [...] } 两种常见结构
+    """
+    lives = data.get("lives")
+    if not isinstance(lives, list):
+        return
+    for item in lives:
+        if not isinstance(item, dict):
+            continue
+        epg = item.get("epg")
+        dead = (not epg) or any(h in str(epg) for h in EPG_DEAD_HOSTS)
+        if dead:
+            item["epg"] = EPG_REPLACEMENT
+
 # 多仓订阅格式：顶层为 urls 数组
 MULTI_KEYS = ("urls", "订阅")
 
@@ -307,6 +335,7 @@ def main() -> int:
         for url in urls:
             try:
                 data = fetch_config(url)
+                fix_lives_epg(data)
                 out_path = os.path.join(OUTPUT_DIR, f"{sid}.json")
                 with open(out_path, "w", encoding="utf-8") as f:
                     json.dump(data, f, ensure_ascii=False, indent=2)
@@ -336,6 +365,7 @@ def main() -> int:
                     with open(cache_path, "r", encoding="utf-8") as f:
                         cached = json.load(f)
                     if is_valid_tvbox_config(cached):
+                        fix_lives_epg(cached)
                         subscriptions.append(
                             {"name": name, "url": f"{raw_base}/{sid}.json"}
                         )
@@ -365,6 +395,7 @@ def main() -> int:
     merged = merge_configs(fetched)
     merged_path = os.path.join(OUTPUT_DIR, "单仓聚合.json")
     if merged is not None:
+        fix_lives_epg(merged)
         with open(merged_path, "w", encoding="utf-8") as f:
             json.dump(merged, f, ensure_ascii=False, indent=2)
         print(f"聚合单仓：{merged_path}（共 {len(merged.get('sites', []))} 个站点）")
