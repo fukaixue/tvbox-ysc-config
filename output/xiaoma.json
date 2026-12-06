@@ -1319,35 +1319,40 @@
       "type": 0,
       "url": "https://develop202.github.io/migu_video/interface.txt",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "手动不知何时更新",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/x.txt",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "有效期27年7月",
       "type": 0,
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "音乐所",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "一起看",
@@ -1358,7 +1363,8 @@
       "ext": {
         "sp": "Huya"
       },
-      "timeout": 10
+      "timeout": 10,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "肥羊虎牙一起看",
@@ -1366,7 +1372,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0"
+      "ua": "okHttp/Mod-1.4.0.0",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "肥羊B站直播",
@@ -1374,7 +1381,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0"
+      "ua": "okHttp/Mod-1.4.0.0",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "肥羊斗鱼一起看",
@@ -1382,7 +1390,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0"
+      "ua": "okHttp/Mod-1.4.0.0",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
       "name": "肥羊YY轮播",
@@ -1390,7 +1399,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0"
+      "ua": "okHttp/Mod-1.4.0.0",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     }
   ],
   "hosts": [
