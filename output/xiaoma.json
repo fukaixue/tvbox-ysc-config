@@ -1319,40 +1319,45 @@
       "type": 0,
       "url": "https://develop202.github.io/migu_video/interface.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "手动不知何时更新",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/x.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "有效期27年7月",
       "type": 0,
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "音乐所",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "一起看",
@@ -1363,16 +1368,17 @@
       "ext": {
         "sp": "Huya"
       },
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 30,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA"
     },
     {
       "name": "肥羊虎牙一起看",
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u",
       "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
+      "timeout": 30,
+      "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
@@ -1380,8 +1386,8 @@
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u",
       "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
+      "timeout": 30,
+      "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
@@ -1389,8 +1395,8 @@
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u",
       "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
+      "timeout": 30,
+      "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
@@ -1398,8 +1404,8 @@
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u",
       "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
+      "timeout": 30,
+      "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
     },
     {
@@ -1407,6 +1413,8 @@
       "type": 0,
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA",
+      "timeout": 30,
       "playerType": 2
     }
   ],

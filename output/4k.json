@@ -613,26 +613,31 @@
       "playerType": 1,
       "url": "http://xhztv.top/njyy.txt",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "ua": "AptvPlayer-UA",
+      "timeout": 30
     },
     {
       "group": "redirect",
       "channels": [
         {
           "name": "live",
-          "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
           "urls": [
             "proxy://do=live&type=txt&ext=http://home.jundie.top:81/ray/tvlive.txt"
           ]
         }
       ],
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA",
+      "timeout": 30
     },
     {
       "name": "index",
       "type": 0,
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "ua": "AptvPlayer-UA",
+      "timeout": 30,
       "playerType": 2
     }
   ],
