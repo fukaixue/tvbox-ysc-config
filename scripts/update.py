@@ -84,14 +84,15 @@ EXTRA_LIVES = (
 )
 
 def add_extra_lives(data):
-    """把 EXTRA_LIVES 追加到配置的 lives 末尾（按 name 去重，已有同名分组不重复加）。"""
+    """把 EXTRA_LIVES 追加到配置的 lives 末尾（先剔除同名旧条目，保证自建分组始终位于末尾）。"""
     lives = data.get("lives")
     if not isinstance(lives, list):
         lives = []
-    have = {item.get("name") for item in lives if isinstance(item, dict)}
+    extra_names = {item["name"] for item in EXTRA_LIVES}
+    # 先剔除已有同名分组，再统一追加到末尾，保证自建分组始终排在 lives 最后
+    lives = [item for item in lives if not (isinstance(item, dict) and item.get("name") in extra_names)]
     for item in EXTRA_LIVES:
-        if item["name"] not in have:
-            lives.append(dict(item))
+        lives.append(dict(item))
     data["lives"] = lives
 
 # 多仓订阅格式：顶层为 urls 数组
