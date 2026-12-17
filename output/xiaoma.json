@@ -1401,6 +1401,13 @@
       "timeout": 10,
       "ua": "okHttp/Mod-1.4.0.0",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+    },
+    {
+      "name": "index",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "playerType": 2
     }
   ],
   "hosts": [

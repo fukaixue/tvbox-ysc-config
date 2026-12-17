@@ -6494,6 +6494,13 @@
       "playerType": 2
     },
     {
+      "name": "index",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "playerType": 2
+    },
+    {
       "name": "Kimentanm",
       "type": 0,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",

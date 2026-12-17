@@ -216,5 +216,14 @@
       "name": "请勿贩卖📚在线",
       "url": "http://zhangqun1818.serv00.net/zq/api.json"
     }
+  ],
+  "lives": [
+    {
+      "name": "index",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "playerType": 2
+    }
   ]
 }

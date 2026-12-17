@@ -128,5 +128,14 @@
       "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
       "name": "🚀短剧大全"
     }
+  ],
+  "lives": [
+    {
+      "name": "index",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "playerType": 2
+    }
   ]
 }

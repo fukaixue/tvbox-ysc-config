@@ -1159,6 +1159,13 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "bingcha/1.1 (mianfeifenxiang) ",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+    },
+    {
+      "name": "index",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "playerType": 2
     }
   ],
   "headers": [
