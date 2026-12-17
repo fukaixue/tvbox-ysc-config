@@ -610,8 +610,7 @@
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     },
     {
       "name": "index",
@@ -619,8 +618,7 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     }
   ],
   "headers": [

@@ -3582,7 +3582,6 @@
       "name": "肥猫",
       "type": 0,
       "url": "http://我不是.肥猫.live/TV/tvzb.txt",
-      "playerType": 1,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png",
@@ -3592,7 +3591,6 @@
       "name": "SAO0",
       "type": 0,
       "url": "./libs/tv/tvlive.txt",
-      "playerType": 1,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png",
@@ -3602,7 +3600,6 @@
       "name": "IPV6",
       "type": 0,
       "url": "./lib/tv/ipv6.m3u",
-      "playerType": 1,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png",
@@ -3614,8 +3611,7 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     }
   ]
 }

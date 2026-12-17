@@ -136,8 +136,7 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     }
   ]
 }

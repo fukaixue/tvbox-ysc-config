@@ -733,7 +733,6 @@
       "name": "live",
       "type": 0,
       "url": "http://xhztv.top/xhz/live.txt",
-      "playerType": 1,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png",
@@ -745,8 +744,7 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     }
   ],
   "doh": [

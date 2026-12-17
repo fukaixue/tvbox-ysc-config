@@ -1149,7 +1149,6 @@
       "name": "Kimentanm",
       "type": 0,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "timeout": 30
@@ -1157,7 +1156,6 @@
     {
       "name": "综合直播",
       "type": 0,
-      "playerType": 2,
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
@@ -1169,8 +1167,7 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
-      "playerType": 2
+      "timeout": 30
     }
   ],
   "headers": [
