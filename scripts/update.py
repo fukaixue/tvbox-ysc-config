@@ -63,7 +63,7 @@ LIVE_TIMEOUT = 30
 def fix_lives_epg(data):
     """统一修正配置中 lives 的每个直播分组：
     - epg 一律替换为 EPG_REPLACEMENT（已有可用地址的也统一，避免混用）
-    - ua 一律设为 LIVE_UA，timeout 一律设为 LIVE_TIMEOUT
+    - ua 一律设为 LIVE_UA，timeout 一律设为 LIVE_TIMEOUT，移除 playerType（跟随 App 设置）
     - 老格式 {group, channels:[...]} 条目：频道级 epg 删除，只保留分组级那一个
     - 支持 lives 为 list[dict] 或 {group: [...] } 两种常见结构
     """
@@ -76,6 +76,8 @@ def fix_lives_epg(data):
         item["epg"] = EPG_REPLACEMENT
         item["ua"] = LIVE_UA
         item["timeout"] = LIVE_TIMEOUT
+        # 不指定播放器，跟随 App 全局设置
+        item.pop("playerType", None)
         channels = item.get("channels")
         if isinstance(channels, list):
             for ch in channels:
@@ -91,7 +93,6 @@ EXTRA_LIVES = (
         "epg": EPG_REPLACEMENT,
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
-        "playerType": 2,
     },
 )
 
