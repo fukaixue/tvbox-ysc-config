@@ -72,6 +72,28 @@ def fix_lives_epg(data):
         if dead:
             item["epg"] = EPG_REPLACEMENT
 
+# ---- 追加自建直播分组：iptv-org 全球频道索引，EPG 用 epg.cdn.loc.cc 查询接口 ----
+EXTRA_LIVES = (
+    {
+        "name": "index",
+        "type": 0,
+        "url": "https://iptv-org.github.io/iptv/index.m3u",
+        "epg": EPG_REPLACEMENT,
+        "playerType": 2,
+    },
+)
+
+def add_extra_lives(data):
+    """把 EXTRA_LIVES 追加到配置的 lives 末尾（按 name 去重，已有同名分组不重复加）。"""
+    lives = data.get("lives")
+    if not isinstance(lives, list):
+        lives = []
+    have = {item.get("name") for item in lives if isinstance(item, dict)}
+    for item in EXTRA_LIVES:
+        if item["name"] not in have:
+            lives.append(dict(item))
+    data["lives"] = lives
+
 # 多仓订阅格式：顶层为 urls 数组
 MULTI_KEYS = ("urls", "订阅")
 
@@ -336,6 +358,7 @@ def main() -> int:
             try:
                 data = fetch_config(url)
                 fix_lives_epg(data)
+                add_extra_lives(data)
                 out_path = os.path.join(OUTPUT_DIR, f"{sid}.json")
                 with open(out_path, "w", encoding="utf-8") as f:
                     json.dump(data, f, ensure_ascii=False, indent=2)
@@ -366,6 +389,7 @@ def main() -> int:
                         cached = json.load(f)
                     if is_valid_tvbox_config(cached):
                         fix_lives_epg(cached)
+                        add_extra_lives(cached)
                         subscriptions.append(
                             {"name": name, "url": f"{raw_base}/{sid}.json"}
                         )
@@ -396,6 +420,7 @@ def main() -> int:
     merged_path = os.path.join(OUTPUT_DIR, "单仓聚合.json")
     if merged is not None:
         fix_lives_epg(merged)
+        add_extra_lives(merged)
         with open(merged_path, "w", encoding="utf-8") as f:
             json.dump(merged, f, ensure_ascii=False, indent=2)
         print(f"聚合单仓：{merged_path}（共 {len(merged.get('sites', []))} 个站点）")
