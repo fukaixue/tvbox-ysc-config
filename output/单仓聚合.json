@@ -6488,7 +6488,7 @@
       "name": "Gather「果」",
       "type": 3,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "https://material.1989.click/epg.xml.gz",
       "ua": "okhttp/3.8.1",
       "timeout": 10,
       "playerType": 2
@@ -6497,16 +6497,14 @@
       "name": "Kimentanm",
       "type": 0,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "playerType": 2
     },
     {
       "name": "综合直播",
       "type": 0,
       "playerType": 2,
       "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang) ",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "bingcha/1.1 (mianfeifenxiang) "
     },
     {
       "name": "肥猫",
@@ -6514,7 +6512,7 @@
       "url": "http://我不是.肥猫.live/TV/tvzb.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
@@ -6523,7 +6521,7 @@
       "url": "./libs/tv/tvlive.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
@@ -6532,7 +6530,7 @@
       "url": "./lib/tv/ipv6.m3u",
       "playerType": 1,
       "ua": "okhttp/3.15",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
@@ -6540,40 +6538,35 @@
       "type": 0,
       "url": "https://develop202.github.io/migu_video/interface.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "手动不知何时更新",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/x.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "有效期27年7月",
       "type": 0,
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "音乐所",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 2,
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "一起看",
@@ -6584,8 +6577,7 @@
       "ext": {
         "sp": "Huya"
       },
-      "timeout": 10,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "timeout": 10
     },
     {
       "name": "肥羊虎牙一起看",
@@ -6593,8 +6585,7 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "okHttp/Mod-1.4.0.0"
     },
     {
       "name": "肥羊B站直播",
@@ -6602,8 +6593,7 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "okHttp/Mod-1.4.0.0"
     },
     {
       "name": "肥羊斗鱼一起看",
@@ -6611,8 +6601,7 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "okHttp/Mod-1.4.0.0"
     },
     {
       "name": "肥羊YY轮播",
@@ -6620,14 +6609,13 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u",
       "playerType": 2,
       "timeout": 10,
-      "ua": "okHttp/Mod-1.4.0.0",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "okHttp/Mod-1.4.0.0"
     },
     {
       "name": "欧歌",
       "type": 0,
       "url": "https://xn--dkw0c.v.nxog.top/m/tv/没了?ou=33c",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -6637,15 +6625,14 @@
       "type": 0,
       "playerType": 2,
       "url": "https://bc.188766.xyz/?ip=&json=true",
-      "ua": "bingcha/1.1(mianfeifenxiang)",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "ua": "bingcha/1.1(mianfeifenxiang)"
     },
     {
       "name": "直播",
       "type": 0,
       "playerType": 1,
       "url": "http://xhztv.top/njyy.txt",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
@@ -6658,8 +6645,7 @@
             "proxy://do=live&type=txt&ext=http://home.jundie.top:81/ray/tvlive.txt"
           ]
         }
-      ],
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      ]
     },
     {
       "name": "live",
@@ -6667,7 +6653,7 @@
       "url": "http://xhztv.top/xhz/live.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
   ],
