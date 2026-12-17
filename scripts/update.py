@@ -45,68 +45,10 @@ SOURCE_INTERVAL = 2  # 每个源之间的间隔秒数（降低被限流概率）
 # 判定"像 TVBox 单仓配置"的顶层字段
 TVBOX_KEYS = ("sites", "spiders", "lives", "store", "exts", "parses", "flags")
 
-# ---- EPG 修正：把上游源里已失效/被 DNS 污染的 EPG 地址统一替换为可用接口 ----
-# {name} 会替换为频道名，{date} 替换为当天日期（diyp 查询式接口）
-EPG_REPLACEMENT = "https://epg.cdn.loc.cc/?ch={name}&date={date}"
-# 已知失效/被污染的 EPG 服务器（域名匹配即替换）
-EPG_DEAD_HOSTS = (
-    "material.1989.click",
-    "epg.112114.xyz",
-    "diyp.112114.xyz",
-    "cdn.1678520.xyz",
-)
-
-# 直播请求统一 UA（部分直播服务器按 UA 做白名单）与连接超时（秒）
-LIVE_UA = "AptvPlayer-UA"
-LIVE_TIMEOUT = 30
-
-def fix_lives_epg(data):
-    """统一修正配置中 lives 的每个直播分组：
-    - epg 一律替换为 EPG_REPLACEMENT（已有可用地址的也统一，避免混用）
-    - ua 一律设为 LIVE_UA，timeout 一律设为 LIVE_TIMEOUT，移除 playerType（跟随 App 设置）
-    - 老格式 {group, channels:[...]} 条目：频道级 epg 删除，只保留分组级那一个
-    - 支持 lives 为 list[dict] 或 {group: [...] } 两种常见结构
-    """
-    lives = data.get("lives")
-    if not isinstance(lives, list):
-        return
-    for item in lives:
-        if not isinstance(item, dict):
-            continue
-        item["epg"] = EPG_REPLACEMENT
-        item["ua"] = LIVE_UA
-        item["timeout"] = LIVE_TIMEOUT
-        # 不指定播放器，跟随 App 全局设置
-        item.pop("playerType", None)
-        channels = item.get("channels")
-        if isinstance(channels, list):
-            for ch in channels:
-                if isinstance(ch, dict) and "epg" in ch:
-                    del ch["epg"]
-
-# ---- 追加自建直播分组：iptv-org 全球频道索引，EPG 用 epg.cdn.loc.cc 查询接口 ----
-EXTRA_LIVES = (
-    {
-        "name": "index",
-        "type": 0,
-        "url": "https://iptv-org.github.io/iptv/index.m3u",
-        "epg": EPG_REPLACEMENT,
-        "ua": LIVE_UA,
-        "timeout": LIVE_TIMEOUT,
-    },
-)
-
-def add_extra_lives(data):
-    """把 EXTRA_LIVES 追加到配置的 lives 末尾（先剔除同名旧条目，保证自建分组始终位于末尾）。"""
-    lives = data.get("lives")
-    if not isinstance(lives, list):
-        lives = []
-    extra_names = {item["name"] for item in EXTRA_LIVES}
-    # 先剔除已有同名分组，再统一追加到末尾，保证自建分组始终排在 lives 最后
-    lives = [item for item in lives if not (isinstance(item, dict) and item.get("name") in extra_names)]
-    for item in EXTRA_LIVES:
-        lives.append(dict(item))
-    data["lives"] = lives
+# ---- 本仓库定制：EPG/UA/timeout 统一修正、追加自建直播分组 ----
+# 具体规则见 scripts/customize.py（上游无此文件，合并不会冲突）
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from customize import fix_lives_epg, add_extra_lives  # noqa: E402
 
 # 多仓订阅格式：顶层为 urls 数组
 MULTI_KEYS = ("urls", "订阅")
