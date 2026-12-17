@@ -56,9 +56,15 @@ EPG_DEAD_HOSTS = (
     "cdn.1678520.xyz",
 )
 
+# 直播请求统一 UA（部分直播服务器按 UA 做白名单）与连接超时（秒）
+LIVE_UA = "AptvPlayer-UA"
+LIVE_TIMEOUT = 30
+
 def fix_lives_epg(data):
-    """原地修正配置中 lives 的 epg 字段：
-    - 命中失效域名或为空的条目替换为 EPG_REPLACEMENT
+    """统一修正配置中 lives 的每个直播分组：
+    - epg 一律替换为 EPG_REPLACEMENT（已有可用地址的也统一，避免混用）
+    - ua 一律设为 LIVE_UA，timeout 一律设为 LIVE_TIMEOUT
+    - 老格式 {group, channels:[...]} 条目：频道级 epg 删除，只保留分组级那一个
     - 支持 lives 为 list[dict] 或 {group: [...] } 两种常见结构
     """
     lives = data.get("lives")
@@ -67,10 +73,14 @@ def fix_lives_epg(data):
     for item in lives:
         if not isinstance(item, dict):
             continue
-        epg = item.get("epg")
-        dead = (not epg) or any(h in str(epg) for h in EPG_DEAD_HOSTS)
-        if dead:
-            item["epg"] = EPG_REPLACEMENT
+        item["epg"] = EPG_REPLACEMENT
+        item["ua"] = LIVE_UA
+        item["timeout"] = LIVE_TIMEOUT
+        channels = item.get("channels")
+        if isinstance(channels, list):
+            for ch in channels:
+                if isinstance(ch, dict) and "epg" in ch:
+                    del ch["epg"]
 
 # ---- 追加自建直播分组：iptv-org 全球频道索引，EPG 用 epg.cdn.loc.cc 查询接口 ----
 EXTRA_LIVES = (
@@ -79,6 +89,8 @@ EXTRA_LIVES = (
         "type": 0,
         "url": "https://iptv-org.github.io/iptv/index.m3u",
         "epg": EPG_REPLACEMENT,
+        "ua": LIVE_UA,
+        "timeout": LIVE_TIMEOUT,
         "playerType": 2,
     },
 )
