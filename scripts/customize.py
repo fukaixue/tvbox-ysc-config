@@ -1,6 +1,6 @@
 """本仓库自建的定制逻辑（上游没有这个文件，合并上游时不会冲突）。
 由 update.py 在每次写入配置前调用：
-- fix_lives_epg:  统一 lives 的 epg / ua / timeout，移除 playerType，清理重复 epg
+- fix_lives_epg:  统一 lives 的 epg / ua / timeout / logo，移除 playerType，清理重复 epg
 - add_extra_lives: 把 EXTRA_LIVES（index 分组）追加到 lives 末尾
 修改直播参数只需改这个文件。"""
 
@@ -10,6 +10,7 @@ EPG_REPLACEMENT = "https://epg.cdn.loc.cc/?ch={name}&date={date}"
 # 直播请求统一 UA（部分直播服务器按 UA 做白名单）与连接超时（秒）
 LIVE_UA = "AptvPlayer-UA"
 LIVE_TIMEOUT = 30
+LIVE_LOGO = "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
 
 def fix_lives_epg(data):
     """统一修正配置中 lives 的每个直播分组：
@@ -27,6 +28,8 @@ def fix_lives_epg(data):
         item["epg"] = EPG_REPLACEMENT
         item["ua"] = LIVE_UA
         item["timeout"] = LIVE_TIMEOUT
+        # 分组 logo：{name} 由 App 替换为分组名
+        item["logo"] = LIVE_LOGO
         # 不指定播放器，跟随 App 全局设置
         item.pop("playerType", None)
         channels = item.get("channels")
@@ -44,6 +47,7 @@ EXTRA_LIVES = (
         "epg": EPG_REPLACEMENT,
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
+        "logo": LIVE_LOGO,
     },
 )
 
