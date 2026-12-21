@@ -612,7 +612,7 @@
       "type": 0,
       "url": "http://xhztv.top/njyy.txt",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "ua": "AptvPlayer-UA",
       "timeout": 30
     },
@@ -628,7 +628,8 @@
       ],
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "index",
@@ -636,7 +637,8 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     }
   ],
   "parses": [

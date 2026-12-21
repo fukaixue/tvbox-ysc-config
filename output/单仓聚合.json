@@ -6498,7 +6498,8 @@
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "Kimentanm",
@@ -6506,7 +6507,8 @@
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "综合直播",
@@ -6514,7 +6516,8 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "肥猫",
@@ -6522,7 +6525,7 @@
       "url": "http://我不是.肥猫.live/TV/tvzb.txt",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "timeout": 30
     },
     {
@@ -6531,7 +6534,7 @@
       "url": "./libs/tv/tvlive.txt",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "timeout": 30
     },
     {
@@ -6540,7 +6543,7 @@
       "url": "./lib/tv/ipv6.m3u",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "timeout": 30
     },
     {
@@ -6549,7 +6552,8 @@
       "url": "https://develop202.github.io/migu_video/interface.txt",
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "手动不知何时更新",
@@ -6557,7 +6561,8 @@
       "url": "https://szyyds.cn/tv/live/x.txt",
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "有效期27年7月",
@@ -6565,7 +6570,8 @@
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "自动更新",
@@ -6573,7 +6579,8 @@
       "url": "https://z.szyyds.cn/iptv",
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "音乐所",
@@ -6581,7 +6588,8 @@
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "一起看",
@@ -6593,7 +6601,8 @@
       },
       "timeout": 30,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "ua": "AptvPlayer-UA"
+      "ua": "AptvPlayer-UA",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "肥羊虎牙一起看",
@@ -6601,7 +6610,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u",
       "timeout": 30,
       "ua": "AptvPlayer-UA",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "肥羊B站直播",
@@ -6609,7 +6619,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u",
       "timeout": 30,
       "ua": "AptvPlayer-UA",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "肥羊斗鱼一起看",
@@ -6617,7 +6628,8 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u",
       "timeout": 30,
       "ua": "AptvPlayer-UA",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "肥羊YY轮播",
@@ -6625,14 +6637,15 @@
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u",
       "timeout": 30,
       "ua": "AptvPlayer-UA",
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "欧歌",
       "type": 0,
       "url": "https://xn--dkw0c.v.nxog.top/m/tv/没了?ou=33c",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "timeout": 30,
       "ua": "AptvPlayer-UA"
     },
@@ -6642,14 +6655,15 @@
       "url": "https://bc.188766.xyz/?ip=&json=true",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "直播",
       "type": 0,
       "url": "http://xhztv.top/njyy.txt",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "ua": "AptvPlayer-UA",
       "timeout": 30
     },
@@ -6665,7 +6679,8 @@
       ],
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "live",
@@ -6673,7 +6688,7 @@
       "url": "http://xhztv.top/xhz/live.txt",
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png",
       "timeout": 30
     },
     {
@@ -6682,7 +6697,8 @@
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     }
   ],
   "parses": [
