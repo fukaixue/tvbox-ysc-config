@@ -53,7 +53,7 @@ EXTRA_LIVES = (
     {
         "name": "radio",
         "type": 0,
-        "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fukaixue/radio-playlists/main/radio-grouped.m3u",
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,
