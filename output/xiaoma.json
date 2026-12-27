@@ -1416,6 +1416,14 @@
       "ua": "AptvPlayer-UA",
       "timeout": 30,
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
+    },
+    {
+      "name": "radio",
+      "type": 0,
+      "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+      "ua": "AptvPlayer-UA",
+      "timeout": 30,
+      "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     }
   ],
   "hosts": [
