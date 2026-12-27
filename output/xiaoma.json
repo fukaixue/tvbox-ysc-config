@@ -1318,7 +1318,7 @@
       "name": "咪咕",
       "type": 0,
       "url": "https://develop202.github.io/migu_video/interface.txt",
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1327,7 +1327,7 @@
       "name": "手动不知何时更新",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/x.txt",
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1336,7 +1336,7 @@
       "name": "有效期27年7月",
       "type": 0,
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1345,7 +1345,7 @@
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1354,7 +1354,7 @@
       "name": "音乐所",
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1367,7 +1367,7 @@
       "ext": {
         "sp": "Huya"
       },
-      "timeout": 30,
+      "timeout": 10,
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1376,7 +1376,7 @@
       "name": "肥羊虎牙一起看",
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u",
-      "timeout": 30,
+      "timeout": 10,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1385,7 +1385,7 @@
       "name": "肥羊B站直播",
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u",
-      "timeout": 30,
+      "timeout": 10,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1394,7 +1394,7 @@
       "name": "肥羊斗鱼一起看",
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u",
-      "timeout": 30,
+      "timeout": 10,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1403,7 +1403,7 @@
       "name": "肥羊YY轮播",
       "type": 0,
       "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u",
-      "timeout": 30,
+      "timeout": 10,
       "ua": "AptvPlayer-UA",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
@@ -1411,18 +1411,18 @@
     {
       "name": "index",
       "type": 0,
-      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "url": "https://gh-proxy.org/https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
+      "timeout": 10,
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     },
     {
       "name": "radio",
       "type": 0,
-      "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+      "url": "https://gh-proxy.org/https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
       "ua": "AptvPlayer-UA",
-      "timeout": 30,
+      "timeout": 10,
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
     }
   ],

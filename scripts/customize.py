@@ -9,7 +9,7 @@
 EPG_REPLACEMENT = "https://epg.cdn.loc.cc/?ch={name}&date={date}"
 # 直播请求统一 UA（部分直播服务器按 UA 做白名单）与连接超时（秒）
 LIVE_UA = "AptvPlayer-UA"
-LIVE_TIMEOUT = 30
+LIVE_TIMEOUT = 10
 LIVE_LOGO = "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
 
 def fix_lives_epg(data):
@@ -43,7 +43,7 @@ EXTRA_LIVES = (
     {
         "name": "index",
         "type": 0,
-        "url": "https://iptv-org.github.io/iptv/index.m3u",
+        "url": "https://gh-proxy.org/https://iptv-org.github.io/iptv/index.m3u",
         "epg": EPG_REPLACEMENT,
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
@@ -53,7 +53,7 @@ EXTRA_LIVES = (
     {
         "name": "radio",
         "type": 0,
-        "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+        "url": "https://gh-proxy.org/https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,
