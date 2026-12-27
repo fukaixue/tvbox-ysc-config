@@ -43,7 +43,7 @@ EXTRA_LIVES = (
     {
         "name": "index",
         "type": 0,
-        "url": "https://gh-proxy.org/https://iptv-org.github.io/iptv/index.m3u",
+        "url": "https://iptv-org.github.io/iptv/index.m3u",
         "epg": EPG_REPLACEMENT,
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
@@ -53,7 +53,7 @@ EXTRA_LIVES = (
     {
         "name": "radio",
         "type": 0,
-        "url": "https://gh-proxy.org/https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+        "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,

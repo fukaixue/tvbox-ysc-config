@@ -3608,7 +3608,7 @@
     {
       "name": "index",
       "type": 0,
-      "url": "https://gh-proxy.org/https://iptv-org.github.io/iptv/index.m3u",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
       "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "ua": "AptvPlayer-UA",
       "timeout": 10,
@@ -3617,7 +3617,7 @@
     {
       "name": "radio",
       "type": 0,
-      "url": "https://gh-proxy.org/https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+      "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
       "ua": "AptvPlayer-UA",
       "timeout": 10,
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
