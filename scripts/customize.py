@@ -49,6 +49,15 @@ EXTRA_LIVES = (
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,
     },
+    # 自建电台直播：Radio Browser 全量，group-title=国家|流派，无 EPG，台标走条目内 tvg-logo
+    {
+        "name": "radio",
+        "type": 0,
+        "url": "https://fukaixue.github.io/radio-playlists/radio-grouped.m3u",
+        "ua": LIVE_UA,
+        "timeout": LIVE_TIMEOUT,
+        "logo": LIVE_LOGO,
+    },
 )
 
 def add_extra_lives(data):

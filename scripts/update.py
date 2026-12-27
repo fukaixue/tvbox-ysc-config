@@ -355,7 +355,10 @@ def main() -> int:
                         entry["used_url"] = "(缓存)"
                         ok_count += 1
                         saved = True
-                        print(f"[CACHE] {name}  使用上次缓存配置")
+                        # 写回缓存文件，否则 extra lives 只存在于内存，本轮不落盘
+                        with open(cache_path, "w", encoding="utf-8") as f:
+                            json.dump(cached, f, ensure_ascii=False, indent=2)
+                        print(f"[CACHE] {name}  使用上次缓存配置（已写回）")
                 except Exception:
                     pass
             if not saved:
