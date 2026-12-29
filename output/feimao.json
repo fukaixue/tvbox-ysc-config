@@ -625,7 +625,7 @@
     {
       "name": "radio",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fukaixue/radio-playlists/main/radio-grouped.m3u",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fukaixue/radio-playlists/main/radio-top500.m3u",
       "ua": "AptvPlayer-UA",
       "timeout": 10,
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"

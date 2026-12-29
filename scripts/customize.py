@@ -49,11 +49,11 @@ EXTRA_LIVES = (
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,
     },
-    # 自建电台直播：Radio Browser 全量，group-title=国家|流派，无 EPG，台标走条目内 tvg-logo
+    # 自建电台直播：Radio Browser 按票数前 500，group-title=流派、台名带国家前缀，无 EPG，带 tvg-logo
     {
         "name": "radio",
         "type": 0,
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fukaixue/radio-playlists/main/radio-grouped.m3u",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fukaixue/radio-playlists/main/radio-top500.m3u",
         "ua": LIVE_UA,
         "timeout": LIVE_TIMEOUT,
         "logo": LIVE_LOGO,
