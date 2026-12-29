@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | 肥猫 | ✅ 成功 | `http://肥猫.net/tv` |
 | 饭太硬 | ❌ 失败 | HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80... |
-| 王二小 | ✅ 成功 | `https://9280.kstore.vip/newwex.json` |
+| 王二小 | ✅ 成功 | `https://d.kstore.dev/download/9280/wex.json` |
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
 | 小马 | ✅ 成功 | `https://szyyds.cn/tv/x.json` |
 | 讴歌 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
